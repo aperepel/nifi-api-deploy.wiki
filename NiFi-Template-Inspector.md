@@ -12,6 +12,7 @@ Note how a URI is in quotes due to special characters in it:
 
 nifi:
   templateUri: https://cwiki.apache.org/confluence/download/attachments/57904847/Hello_NiFi_Web_Service.xml?version=1&modificationDate=1449369797000&api=v2
+  templateName: Hello NiFi Web Service
 controllerServices:
   StandardHttpContextMap:
     state: ENABLED
