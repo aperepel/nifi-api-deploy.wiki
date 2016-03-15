@@ -1,7 +1,7 @@
 # NiFi Template Inspector
 
 * Quickly inspect any template (can point to remote URIs as well, not only local files)
-* Generats a YAML output which can be used with the `NiFiDeploy.groovy' next
+* Generates a YAML output which can be used with the `NiFiDeploy.groovy' next
 * A user need only copy/paste properties she wants changed on deployment (e.g. overriding template settings)
 
 E.g. let's take a look at the `Hello NiFi Web Service` from the NiFi wiki page: https://cwiki.apache.org/confluence/display/NIFI/Example+Dataflow+Templates
