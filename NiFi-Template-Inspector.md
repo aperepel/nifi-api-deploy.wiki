@@ -8,7 +8,7 @@ E.g. let's take a look at the `Hello NiFi Web Service` from the NiFi wiki page: 
 
 Note how a URI is in quotes due to special characters in it:
 ```
-♨ >  groovy TemplateInspector.groovy 'https://cwiki.apache.org/confluence/download/attachments/57904847/Hello_NiFi_Web_Service.xml?version=1&modificationDate=1449369797000&api=v2'
+♨ >  groovy TemplateInspector.groovy -f 'https://cwiki.apache.org/confluence/download/attachments/57904847/Hello_NiFi_Web_Service.xml?version=1&modificationDate=1449369797000&api=v2'
 
 nifi:
   templateUri: https://cwiki.apache.org/confluence/download/attachments/57904847/Hello_NiFi_Web_Service.xml?version=1&modificationDate=1449369797000&api=v2
