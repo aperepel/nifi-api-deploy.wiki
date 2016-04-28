@@ -16,6 +16,9 @@ nifi:
 controllerServices:
   StandardHttpContextMap:
     state: ENABLED
+    config:
+      Maximum Outstanding Requests: ''
+      Request Expiration: ''
 processGroups:
   Hello NiFi Web Service:
     processors:
@@ -24,7 +27,7 @@ processGroups:
           Listening Port: '8011'
           Hostname: ''
           SSL Context Service: ''
-          HTTP Context Map: b369d993-48ae-4c0e-925b-ffd48846b1a5
+          HTTP Context Map: ${StandardHttpContextMap}
           Allowed Paths: ''
           Default URL Character Set: ''
           Allow GET: ''
@@ -45,9 +48,8 @@ processGroups:
       Respond with enriched data:
         config:
           HTTP Status Code: '200'
-          HTTP Context Map: b369d993-48ae-4c0e-925b-ffd48846b1a5
+          HTTP Context Map: ${StandardHttpContextMap}
 ```
-
 
 
 The output is structured so that a user can quickly copy/paste snippets and override properties for deployment. E.g. here's what the deployment script looks like with an overridden port value for the web service (:
